@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat en tiempo real</title>
+  <style>
+    body { font-family: Arial; display:flex; flex-direction:column; align-items:center; background:#e5ddd5; }
+    #chat { width:90%; max-width:600px; height:70%; overflow:auto; border:1px solid #ccc; background:#fff; padding:10px; border-radius:10px; display:flex; flex-direction:column; gap:5px; }
+    .mensaje { padding:8px 12px; border-radius:15px; max-width:70%; word-wrap:break-word; }
+    .yo { background:#dcf8c6; align-self:flex-end; }
+    .otro { background:#fff; border:1px solid #ccc; align-self:flex-start; }
+    #inputs { margin-top:10px; display:flex; gap:5px; width:90%; max-width:600px; }
+    #inputs input { flex:1; padding:10px; border-radius:20px; border:1px solid #ccc; }
+    #inputs button { padding:10px 20px; border-radius:20px; border:none; background:#128c7e; color:white; cursor:pointer; }
+  </style>
+</head>
+<body>
+  <h1>Chat en tiempo real</h1>
+  <div id="chat"></div>
+  <div id="inputs">
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <input type="text" id="mensaje" placeholder="Escribe algo...">
+    <button id="enviar">Enviar</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="index.js"></script>
+</body>
+</html>
